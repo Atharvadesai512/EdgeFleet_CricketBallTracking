@@ -1,0 +1,9 @@
+﻿ultralytics
+opencv-python
+numpy
+pyyaml
+fastapi
+uvicorn
+python-multipart
+imageio-ffmpeg
+filelock

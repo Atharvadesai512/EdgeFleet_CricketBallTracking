@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "intercept": -0.7451758083252017,
+  "coefficients": [
+    5.8829860233969145,
+    -11.577460072403115,
+    -9.44603866678038,
+    5.510405270752605,
+    -5.130586360929462,
+    0.39509069154448206,
+    -0.2627893396259795
+  ],
+  "positives": 169,
+  "negatives": 1156,
+  "training_sources": [
+    "1c28d313dcea163c5865aff6035cbac6a748ad40ebf8ad05eb1fd9860dea0943",
+    "73eaa995a73f9a58dcad5d6de22c7d979b6878cb0aeed094dc2d0af25cead858",
+    "ae778e476126e3f7a7a48b46687bb7320265bed8ea7327e57bddb7d5b2b87131"
+  ],
+  "checkpoint": "bebcd400824ba9c37a34e9bf774effa3ed07b4caa893b101ed44ea0b4ee2e934",
+  "manifest": "8fdc5d0c5960cbe0af1db4a482b4119925adbfa31ae415d5128abefc370b0597"
+}

@@ -1,0 +1,50 @@
+{
+  "stage": "round8_turf",
+  "training_groups": [
+    "aythorpe-rodding-2020-08-01",
+    "b1-night-turf-session",
+    "parag-turf-night-session",
+    "turf-buddies-day-session",
+    "youtube-mixed-2026-12-10-training",
+    "youtube_LCsbDhufvQg",
+    "youtube_ckJQnHg0rno"
+  ],
+  "training_source_keys": [
+    "084084209359a655887294986c467b4acc47564096ae8d22001095c005fd44ee",
+    "1c28d313dcea163c5865aff6035cbac6a748ad40ebf8ad05eb1fd9860dea0943",
+    "1c63bb7e3c73f230257c3a4a5cd129415728ea65269c647a19041afddba0f845",
+    "23e1d3796c7b9d4018f3c4c956ac1fafab153255c02b19ec73f38487083ddfc8",
+    "3bc9793f165fb9107ead3189659c2aa67476005f8fb6608f37bd4debde1b03c4",
+    "44e07e5954e5a930bcaf3834681c02bfb1bc0eafaf6bb06c10948253e6909564",
+    "73eaa995a73f9a58dcad5d6de22c7d979b6878cb0aeed094dc2d0af25cead858",
+    "81608a19a1e42804866715134ee8f6fc5d5cfa9daf3352b5f418c6b1051d29f8",
+    "ae778e476126e3f7a7a48b46687bb7320265bed8ea7327e57bddb7d5b2b87131",
+    "f4a6fb2faac7f8120374f209ff4c13b56b18a90718eafed5b9355024f56877c6"
+  ],
+  "class_name": "sports ball",
+  "checkpoint_sha256": "8dfc94b81ed115f6f6ebf674b7e5602fb85d1c95e23da8d180ec13b76923ab14",
+  "starting_checkpoint_sha256": "a86901027ffbf4013ff0e22832c3055670ede62435cf5c94d5cdf291df7ae790",
+  "original_seed_sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+  "input_manifest": "ebb14962d6781aaa88f1fea3a95e21da11c3711fa1f39eac59ccb28c023fda4a",
+  "training_views": {
+    "original_train_frames": 2212,
+    "focused_crops": 712,
+    "mild_blur_crops": 356,
+    "focused_hard_negatives": 356,
+    "validation_augmented": false,
+    "synthetic": {
+      "red": 238,
+      "motion_blur": 444,
+      "pink": 235,
+      "white": 118,
+      "orange": 119
+    },
+    "near_turn_grayscale": 144
+  },
+  "public_audit_sha256": "0fd519de5fdc092bb77aa9c9c5d920bc833fa4ce9381845ee0cda04bece8898b",
+  "public_source": "https://universe.roboflow.com/cricket-ball-tracking-dataset/new-ball-tracking/dataset/1",
+  "validation_groups": [
+    "phoenix-validation-session"
+  ],
+  "promotion_allowed": false
+}

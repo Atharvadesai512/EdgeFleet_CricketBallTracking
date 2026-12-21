@@ -1,0 +1,37 @@
+project:
+  name: "Turf Umpire Prototype"
+  default_fps: 60
+
+turf_dimensions_cm:
+  pitch_length: 2012
+  wide_line_width: 264
+
+models:
+  ball_weights: "models/yolo26s.pt"
+  ball_conf_threshold: 0.40
+  review_flag_threshold: 0.75
+
+tracking:
+  max_kalman_gap_frames: 6
+  bounce_velocity_drop: 0.65
+
+# Live umpire decision system (ball detection -> calibration -> decisions).
+# Existing keys above are untouched; these values override the defaults in
+# umpire/settings.py.
+umpire:
+  ball_weights: "models/yolo26s.pt"
+  person_weights: ""
+  ball_conf: 0.15
+  ball_imgsz: 1280
+  person_conf: 0.35
+  person_imgsz: 640
+  person_every: 2
+  device: "0"
+  calibration_path: "calibration/midline.json"
+  bounce_min_conf: 0.12
+  bounce_min_score: 0.45
+  bounce_min_samples: 5
+  bounce_min_pre_samples: 3
+  bounce_post_samples: 2
+  stream_width: 1280
+  jpeg_quality: 72

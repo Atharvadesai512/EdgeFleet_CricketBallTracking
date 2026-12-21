@@ -1,0 +1,52 @@
+{
+  "split": "test",
+  "frames": 66,
+  "long_side": 1536,
+  "sources": [
+    "e1b8108ea8293a0da96da5994e4d32a1d722a969b88e837dec24901dbae75f01",
+    "f0aee2a725a498a46aa04c4f32bd6186bf0d1d0f0be37885fb223e9739aac586"
+  ],
+  "candidate": "6102b2504f0bbe546a15007c63e0356d90136ab91a5777f34d223190a24a5560",
+  "median_ms": 5.1491000049281865,
+  "metrics": {
+    "baseline": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 6,
+      "empty_fp": 1,
+      "precision": 0.938,
+      "recall": 0.714
+    },
+    "confirmed": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 6,
+      "empty_fp": 1,
+      "precision": 0.938,
+      "recall": 0.714
+    },
+    "net_0.3": {
+      "tp": 6,
+      "fp": 59,
+      "fn": 15,
+      "empty_fp": 44,
+      "precision": 0.092,
+      "recall": 0.286
+    },
+    "fallback_0.3": {
+      "tp": 15,
+      "fp": 50,
+      "fn": 6,
+      "empty_fp": 44,
+      "precision": 0.231,
+      "recall": 0.714
+    }
+  },
+  "search": {
+    "flight_windows": 77,
+    "flight_checks": 6,
+    "crop_calls": 6
+  },
+  "recovery_mean_ms": 1.1677272722767102,
+  "recovery_p95_ms": 6.102874998759944
+}

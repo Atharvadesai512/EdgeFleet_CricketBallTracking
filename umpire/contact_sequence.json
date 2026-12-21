@@ -1,0 +1,26 @@
+{
+  "schema": "contact-sequence-1",
+  "weights": [
+    -1.29479632,
+    0.40762928,
+    0.66923935,
+    0.45234815,
+    -0.29745396,
+    -0.2944531,
+    0.65877647,
+    0.91058067,
+    0.83450855,
+    0.00817124,
+    -0.08862442,
+    0.52413186,
+    1.11233725
+  ],
+  "review_only": true,
+  "training_keys": [
+    "1c28d313dcea163c5865aff6035cbac6a748ad40ebf8ad05eb1fd9860dea0943",
+    "7ca961138df5a1fed19c4951233a525d0491d1e4dab7a824e0696ded29110a0a"
+  ],
+  "contacts": 7,
+  "nearby_negatives": 84,
+  "leave_recording_out_top_rank": 7
+}

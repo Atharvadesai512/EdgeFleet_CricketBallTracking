@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "epochs": 32,
+  "seed": 38,
+  "sha256": "6102b2504f0bbe546a15007c63e0356d90136ab91a5777f34d223190a24a5560",
+  "device": "cuda",
+  "training_sources": [
+    "1c28d313dcea163c5865aff6035cbac6a748ad40ebf8ad05eb1fd9860dea0943",
+    "73eaa995a73f9a58dcad5d6de22c7d979b6878cb0aeed094dc2d0af25cead858",
+    "ae778e476126e3f7a7a48b46687bb7320265bed8ea7327e57bddb7d5b2b87131"
+  ],
+  "manifest": "8fdc5d0c5960cbe0af1db4a482b4119925adbfa31ae415d5128abefc370b0597",
+  "training_crops": 1984,
+  "ball_frames": 139,
+  "empty_frames": 109,
+  "approved": false
+}

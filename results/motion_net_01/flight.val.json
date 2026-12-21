@@ -1,0 +1,52 @@
+{
+  "split": "val",
+  "frames": 33,
+  "long_side": 1536,
+  "sources": [
+    "9c162c374b6dcfda30f6c1f3689ff752951b9078167e5955be96f3fdb6792398"
+  ],
+  "candidate": "6102b2504f0bbe546a15007c63e0356d90136ab91a5777f34d223190a24a5560",
+  "median_ms": 6.9303499985835515,
+  "metrics": {
+    "baseline": {
+      "tp": 12,
+      "fp": 1,
+      "fn": 5,
+      "empty_fp": 1,
+      "precision": 0.923,
+      "recall": 0.706
+    },
+    "confirmed": {
+      "tp": 13,
+      "fp": 1,
+      "fn": 4,
+      "empty_fp": 1,
+      "precision": 0.929,
+      "recall": 0.765
+    },
+    "net_0.3": {
+      "tp": 8,
+      "fp": 22,
+      "fn": 9,
+      "empty_fp": 14,
+      "precision": 0.267,
+      "recall": 0.471
+    },
+    "fallback_0.3": {
+      "tp": 14,
+      "fp": 18,
+      "fn": 3,
+      "empty_fp": 15,
+      "precision": 0.438,
+      "recall": 0.824
+    }
+  },
+  "search": {
+    "flight_windows": 27,
+    "flight_checks": 4,
+    "crop_calls": 4,
+    "flight_recovered": 1
+  },
+  "recovery_mean_ms": 1.100790910475718,
+  "recovery_p95_ms": 6.1060600011842325
+}
